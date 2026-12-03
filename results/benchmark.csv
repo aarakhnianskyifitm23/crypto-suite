@@ -1,39 +1,39 @@
 table,name,param,encrypt_or_sign_ms,decrypt_or_verify_ms
-aes,AES-GCM-128,1 КБ,0.0127,0.0107
-aes,AES-GCM-128,100 КБ,0.0176,0.0161
-aes,AES-GCM-128,1 МБ,0.1968,0.2028
-aes,AES-GCM-128,10 МБ,2.4164,2.4249
-aes,AES-GCM-256,1 КБ,0.0096,0.0077
-aes,AES-GCM-256,100 КБ,0.0180,0.0167
-aes,AES-GCM-256,1 МБ,0.1816,0.2737
-aes,AES-GCM-256,10 МБ,2.2933,2.3994
-aes,AES-CBC+HMAC-128,1 КБ,0.0162,0.0138
-aes,AES-CBC+HMAC-128,100 КБ,0.1361,0.0864
-aes,AES-CBC+HMAC-128,1 МБ,1.5943,1.1780
-aes,AES-CBC+HMAC-128,10 МБ,18.0082,14.3537
-aes,AES-CBC+HMAC-256,1 КБ,0.0148,0.0127
-aes,AES-CBC+HMAC-256,100 КБ,0.1539,0.0901
-aes,AES-CBC+HMAC-256,1 МБ,1.7810,1.2078
-aes,AES-CBC+HMAC-256,10 МБ,19.5818,14.4675
-asym_keygen,RSA-2048,,34.9966,
-asym_sign_verify,RSA-2048,,0.2786,0.0225
-rsa_oaep,RSA-2048,32 B,0.0222,0.2754
-asym_keygen,RSA-3072,,154.3554,
-asym_sign_verify,RSA-3072,,0.8478,0.0562
-rsa_oaep,RSA-3072,32 B,0.0418,0.8167
-asym_keygen,RSA-4096,,492.8230,
-asym_sign_verify,RSA-4096,,1.6421,0.0657
-rsa_oaep,RSA-4096,32 B,0.0654,1.6361
-asym_keygen,ECDSA P-256,,0.0115,
-asym_sign_verify,ECDSA P-256,,0.0218,0.0623
-asym_keygen,ECDSA P-384,,0.0950,
-asym_sign_verify,ECDSA P-384,,0.1346,0.2954
-hybrid,RSA-2048,1 КБ,0.0291,0.2907
-hybrid,RSA-2048,100 КБ,0.0423,0.3015
-hybrid,RSA-2048,1 МБ,0.2554,0.5625
-hybrid,RSA-3072,1 КБ,0.0470,0.8362
-hybrid,RSA-3072,100 КБ,0.0646,0.8477
-hybrid,RSA-3072,1 МБ,0.2680,1.1565
-hybrid,RSA-4096,1 КБ,0.0717,1.6665
-hybrid,RSA-4096,100 КБ,0.0955,1.6802
-hybrid,RSA-4096,1 МБ,0.3104,2.0064
+aes,AES-GCM-128,1 КБ,0.006,0.005
+aes,AES-GCM-128,100 КБ,0.021,0.020
+aes,AES-GCM-128,1 МБ,0.542,0.547
+aes,AES-GCM-128,10 МБ,6.680,6.618
+aes,AES-GCM-256,1 КБ,0.006,0.005
+aes,AES-GCM-256,100 КБ,0.023,0.021
+aes,AES-GCM-256,1 МБ,0.213,0.199
+aes,AES-GCM-256,10 МБ,2.684,3.009
+aes,AES-CBC+HMAC-128,1 КБ,0.011,0.010
+aes,AES-CBC+HMAC-128,100 КБ,0.124,0.080
+aes,AES-CBC+HMAC-128,1 МБ,1.295,0.817
+aes,AES-CBC+HMAC-128,10 МБ,14.5,16.5
+aes,AES-CBC+HMAC-256,1 КБ,0.011,0.010
+aes,AES-CBC+HMAC-256,100 КБ,0.125,0.074
+aes,AES-CBC+HMAC-256,1 МБ,1.305,0.797
+aes,AES-CBC+HMAC-256,10 МБ,16.2,16.8
+asym_keygen,RSA-2048,,39.8,
+asym_sign_verify,RSA-2048,,0.412,0.017
+rsa_oaep,RSA-2048,32 B,0.016,0.409
+asym_keygen,RSA-3072,,128.5,
+asym_sign_verify,RSA-3072,,1.289,0.031
+rsa_oaep,RSA-3072,32 B,0.030,1.297
+asym_keygen,RSA-4096,,347.3,
+asym_sign_verify,RSA-4096,,2.990,0.051
+rsa_oaep,RSA-4096,32 B,0.050,2.943
+asym_keygen,ECDSA P-256,,0.010,
+asym_sign_verify,ECDSA P-256,,0.018,0.052
+asym_keygen,ECDSA P-384,,0.083,
+asym_sign_verify,ECDSA P-384,,0.114,0.252
+hybrid,RSA-2048,1 КБ,0.023,0.424
+hybrid,RSA-2048,100 КБ,0.040,0.444
+hybrid,RSA-2048,1 МБ,0.233,0.625
+hybrid,RSA-3072,1 КБ,0.038,1.293
+hybrid,RSA-3072,100 КБ,0.056,1.310
+hybrid,RSA-3072,1 МБ,0.253,1.524
+hybrid,RSA-4096,1 КБ,0.060,2.971
+hybrid,RSA-4096,100 КБ,0.075,2.967
+hybrid,RSA-4096,1 МБ,0.274,3.167
